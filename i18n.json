@@ -1,8 +1,10 @@
 {
-  "locales": ["en", "ca", "ar", "he"],
+  "locales": ["en", "ca", "es", "ar", "he"],
   "defaultLocale": "en",
   "pages": {
     "*": ["common"],
-    "/": ["home"]
+    "/[lang]": ["home"],
+    "/[lang]/playground": ["playground"],
+    "/[lang]/guide": ["guide"]
   }
 }

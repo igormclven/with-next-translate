@@ -1,0 +1,23 @@
+{
+  "metaTitle": "الدليل — مختبر next-translate",
+  "metaDescription": "ثبّت next-translate واضبطه مع Next.js 16 وApp Router وTurbopack والمسارات المكتوبة بأنواع ثابتة وبيانات SEO متعددة اللغات.",
+  "eyebrow": "دليل التنفيذ",
+  "title": "ابنِ مرة واحدة. ترجم كل طبقة.",
+  "description": "خريطة عملية لإعدادات التكوين والتوجيه وقرارات العرض المستخدمة في هذا المختبر.",
+  "viewDocs": "التوثيق الرسمي لـ next-translate",
+  "onThisPage": "في هذه الصفحة",
+  "installTitle": "ثبّت الحزمتين",
+  "installBody": "تحتوي next-translate على مساعدات التشغيل. توضع next-translate-plugin في devDependencies لأنها تحول الملفات أثناء التطوير والبناء فقط.",
+  "configTitle": "فعّل إضافة Turbopack",
+  "configBody": "يستخدم Next.js 16 Turbopack افتراضيًا. يجعل turbopack: true الإضافة تنشئ قواعد Turbopack بدلًا من إعداد webpack.",
+  "routingTitle": "اجعل اللغة في المقدمة",
+  "routingBody": "يجعل مقطع [lang] اللغة النشطة صريحة في كل عنوان URL. يعيد الوكيل توجيه المسارات بلا بادئة ويحفظ اللغة في ملف ارتباط.",
+  "componentsTitle": "اختر ترجمة الخادم أو العميل",
+  "componentsBody": "استخدم createTranslation في مكونات الخادم غير المتزامنة وuseTranslation في مكونات العميل. يشتركان في مساحات الأسماء نفسها.",
+  "seoTitle": "أنشئ بيانات وصفية لكل لغة",
+  "seoBody": "تملك كل مسارات عنوانًا ووصفًا وعنوانًا أساسيًا وبدائل hreflang. تعرض خريطة الموقع اللغات الخمس.",
+  "rtlTitle": "حدد الاتجاه من الجذر",
+  "rtlBody": "يعيين التخطيط الجذري العربية والعبرية إلى rtl. تتولى خصائص CSS المنطقية الهوامش والحدود والمحاذاة تلقائيًا.",
+  "noteTitle": "ملاحظة حول next-translate وApp Router",
+  "noteBody": "تدعم المكتبة App Router، لكن ما تزال هناك مشكلات مفتوحة في SSG والتوجيه. يتحقق هذا المختبر من بناء الإنتاج وكل مسار باستخدام Chromium."
+}

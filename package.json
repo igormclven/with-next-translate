@@ -1,14 +1,47 @@
 {
+  "name": "with-next-translate",
+  "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --hostname 127.0.0.1 --port 3000",
     "build": "next build",
-    "start": "next start"
+    "start": "next start --hostname 127.0.0.1 --port 3000",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint .",
+    "format": "oxfmt .",
+    "format:check": "oxfmt --check .",
+    "audit": "npm audit --audit-level=moderate",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
-    "next": "10.0.3",
-    "next-translate": "1.0.0",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2"
-  }
+    "next": "16.5.3",
+    "next-translate": "3.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/jest-dom": "8.0.0",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.15",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "jsdom": "31.3.0",
+    "next-translate-plugin": "3.2.0",
+    "oxfmt": "0.85.0",
+    "oxlint": "1.100.0",
+    "playwright": "1.66.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": "26.15.1"
+  },
+  "packageManager": "npm@12.2.3"
 }

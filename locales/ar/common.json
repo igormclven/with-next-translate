@@ -1,5 +1,16 @@
 {
-  "title": "مثال with-next-translate",
-  "powered": "Powered by",
-  "alt": "Vercel logo"
+  "skipToContent": "انتقل إلى المحتوى",
+  "navHome": "الرئيسية",
+  "navPlayground": "المختبر",
+  "navGuide": "الدليل",
+  "primaryNavigation": "التنقل الرئيسي",
+  "chooseLanguage": "اختر اللغة",
+  "footerNote": "مختبر مستقل لـ Next.js 16 وnext-translate.",
+  "viewSource": "توثيق المكتبة",
+  "notFoundTitle": "انتقلت هذه الصفحة إلى لغة أخرى.",
+  "notFoundDescription": "المسار غير موجود، لكن بقية المختبر ما زالت هنا.",
+  "backHome": "العودة إلى الرئيسية",
+  "errorTitle": "حدث خطأ أثناء عرض هذه الصفحة.",
+  "errorDescription": "حاول مرة أخرى. إذا استمرت المشكلة، فستجد التفاصيل في سجلات الخادم.",
+  "retry": "حاول مرة أخرى"
 }

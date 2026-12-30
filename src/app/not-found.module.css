@@ -1,0 +1,45 @@
+.page {
+  display: grid;
+  min-height: 65vh;
+  place-content: center;
+  justify-items: center;
+  padding-block: 5rem;
+  text-align: center;
+}
+
+.code {
+  margin: 0;
+  color: var(--warm);
+  font-family: var(--font-mono);
+  font-size: clamp(4rem, 14vw, 9rem);
+  font-weight: 800;
+  letter-spacing: -0.08em;
+  line-height: 0.9;
+}
+
+.page h1 {
+  margin: 1.5rem 0 0.75rem;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: -0.04em;
+}
+
+.page > p:not(.code) {
+  max-width: 48ch;
+  margin: 0;
+  color: var(--muted);
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-block-start: 2rem;
+  padding: 0.8rem 1.1rem;
+  border: 0;
+  border-radius: 0.8rem;
+  background: var(--accent);
+  color: var(--page);
+  cursor: pointer;
+  font-weight: 750;
+  text-decoration: none;
+}

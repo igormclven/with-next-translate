@@ -1,0 +1,23 @@
+{
+  "metaTitle": "מדריך — מעבדת next-translate",
+  "metaDescription": "התקן והגדר את next-translate עם Next.js 16, App Router, Turbopack, מסלולים בטיפוסים ומטא־דאטה רב־לשונית.",
+  "eyebrow": "מדריך יישום",
+  "title": "בנה פעם אחת. תרגם כל שכבה.",
+  "description": "מפה מעשית של התצורה, הניתוב והחלטות הרינדור שבמעבדה הזו.",
+  "viewDocs": "תיעוד רשמי של next-translate",
+  "onThisPage": "בעמוד הזה",
+  "installTitle": "התקן את שתי החבילות",
+  "installBody": "next-translate מכילה את עזרי הריצה. next-translate-plugin משתלבת ב-devDependencies כי היא משנה קבצים רק בפיתוח ובנייה.",
+  "configTitle": "הפעל את תוסף Turbopack",
+  "configBody": "Next.js 16 משתמש ב-Turbopack כברירת מחדל. turbopack: true גורם לתוסף ליצור כללי Turbopack במקום תצורת webpack.",
+  "routingTitle": "שים את השפה ראשונה",
+  "routingBody": "מקטע [lang] הופך את השפה הפעילה למפורשת בכל כתובת. הפרוקסי מפנה מסלולים ללא קידומת ושומר את השפה ב-Cookie.",
+  "componentsTitle": "בחר תרגום שרת או לקוח",
+  "componentsBody": "השתמש ב-createTranslation ברכיבי שרת אסינכרוניים וב-useTranslation ברכיבי לקוח. שניהם משתפים מרחבי שמות בטיפוסים.",
+  "seoTitle": "צור מטא־דאטה לכל שפה",
+  "seoBody": "לכל מסלול יש כותרת, תיאור, כתובת קנונית וחלופות hreflang. מפת האתר מפרטת את חמש השפות.",
+  "rtlTitle": "קבע כיוון בשורש",
+  "rtlBody": "פריסת השורש ממפה ערבית ועברית ל-rtl. מאפייני CSS לוגיים מטפלים אוטומטית ברווחים, מסגרת ויישור.",
+  "noteTitle": "הערה על next-translate ו-App Router",
+  "noteBody": "הספרייה תומכת ב-App Router, אך עדיין קיימות תקלות פתוחות ב-SSG וניתוב. המעבדה בודקת בניית production וכל מסלול ב-Chromium."
+}

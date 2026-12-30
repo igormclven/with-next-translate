@@ -1,5 +1,16 @@
 {
-  "title": "Demostració with-next-translate",
-  "powered": "Powered by",
-  "alt": "Vercel logo"
+  "skipToContent": "Salta al contingut",
+  "navHome": "Inici",
+  "navPlayground": "Proves",
+  "navGuide": "Guia",
+  "primaryNavigation": "Navegació principal",
+  "chooseLanguage": "Tria la llengua",
+  "footerNote": "Un laboratori autocontingut de Next.js 16 i next-translate.",
+  "viewSource": "Documentació de la llibreria",
+  "notFoundTitle": "Aquesta pàgina ha canviat de llengua.",
+  "notFoundDescription": "La ruta no existeix, però la resta del laboratori continua aquí.",
+  "backHome": "Torna a l’inici",
+  "errorTitle": "Alguna cosa ha fallat en renderitzar la pàgina.",
+  "errorDescription": "Torna-ho a provar. Si el problema continua, els registres del servidor n’indicaran el motiu.",
+  "retry": "Torna-ho a provar"
 }

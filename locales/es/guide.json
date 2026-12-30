@@ -1,0 +1,23 @@
+{
+  "metaTitle": "Guía — laboratorio next-translate",
+  "metaDescription": "Instala y configura next-translate con Next.js 16, App Router, Turbopack, rutas tipadas y metadatos multilingües.",
+  "eyebrow": "Guía de implementación",
+  "title": "Constrúyelo una vez. Traduce cada capa.",
+  "description": "Un mapa práctico de la configuración, las rutas y las decisiones de renderizado de este laboratorio.",
+  "viewDocs": "Documentación oficial de next-translate",
+  "onThisPage": "En esta página",
+  "installTitle": "Instala ambos paquetes",
+  "installBody": "next-translate contiene los helpers de runtime. next-translate-plugin va en devDependencies porque solo transforma archivos durante desarrollo y compilación.",
+  "configTitle": "Activa el plugin de Turbopack",
+  "configBody": "Next.js 16 usa Turbopack por defecto. turbopack: true hace que el plugin genere reglas de Turbopack en lugar de configuración de webpack.",
+  "routingTitle": "Pon el locale primero",
+  "routingBody": "El segmento [lang] hace explícito el idioma activo en cada URL. El proxy redirige las rutas sin prefijo y guarda el locale en una cookie.",
+  "componentsTitle": "Elige traducción de servidor o cliente",
+  "componentsBody": "Usa createTranslation en componentes de servidor asíncronos y useTranslation en componentes de cliente. Ambos comparten los namespaces tipados.",
+  "seoTitle": "Genera metadatos por locale",
+  "seoBody": "Cada ruta define título, descripción, URL canónica y alternativas hreflang. El sitemap enumera los cinco idiomas.",
+  "rtlTitle": "Define la dirección en la raíz",
+  "rtlBody": "El layout raíz asigna árabe y hebreo a rtl. Las propiedades CSS lógicas gestionan márgenes, bordes y alineación automáticamente.",
+  "noteTitle": "Una nota sobre next-translate y App Router",
+  "noteBody": "La librería admite App Router, pero aún quedan incidencias abiertas de SSG y rutas. Este laboratorio verifica la compilación de producción y cada ruta con Chromium."
+}

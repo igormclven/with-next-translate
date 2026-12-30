@@ -1,5 +1,16 @@
 {
-  "title": "Example with-next-translate",
-  "powered": "Powered by",
-  "alt": "Vercel logo"
+  "skipToContent": "Skip to content",
+  "navHome": "Home",
+  "navPlayground": "Playground",
+  "navGuide": "Guide",
+  "primaryNavigation": "Primary navigation",
+  "chooseLanguage": "Choose language",
+  "footerNote": "A self-contained Next.js 16 and next-translate laboratory.",
+  "viewSource": "Library documentation",
+  "notFoundTitle": "This page moved to another language.",
+  "notFoundDescription": "The route does not exist, but the rest of the lab is still here.",
+  "backHome": "Back home",
+  "errorTitle": "Something went wrong while rendering this page.",
+  "errorDescription": "Try again. If the problem persists, the server logs will have the details.",
+  "retry": "Try again"
 }

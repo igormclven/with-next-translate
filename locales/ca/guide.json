@@ -1,0 +1,23 @@
+{
+  "metaTitle": "Guia — laboratori next-translate",
+  "metaDescription": "Instal·la i configura next-translate amb Next.js 16, App Router, Turbopack, rutes tipades i metadades multilingües.",
+  "eyebrow": "Guia d’implementació",
+  "title": "Construeix-ho una vegada. Tradueix cada capa.",
+  "description": "Un mapa pràctic de la configuració, el rutatge i les decisions de renderitzat d’aquest laboratori.",
+  "viewDocs": "Documentació oficial de next-translate",
+  "onThisPage": "En aquesta pàgina",
+  "installTitle": "Instal·la els dos paquets",
+  "installBody": "next-translate conté els helpers de runtime. next-translate-plugin va a devDependencies perquè només transforma fitxers durant el desenvolupament i la compilació.",
+  "configTitle": "Activa el plugin de Turbopack",
+  "configBody": "Next.js 16 utilitza Turbopack per defecte. turbopack: true fa que el plugin generi regles de Turbopack en lloc de configuració de webpack.",
+  "routingTitle": "Posa el locale primer",
+  "routingBody": "El segment [lang] fa explícita la llengua activa a cada URL. El proxy redirigeix les rutes sense prefix i desa el locale en una cookie.",
+  "componentsTitle": "Tria traducció de servidor o client",
+  "componentsBody": "Fes servir createTranslation als components de servidor asíncrons i useTranslation als components de client. Tots dos comparteixen els namespaces tipats.",
+  "seoTitle": "Genera metadades per locale",
+  "seoBody": "Cada ruta defineix el títol, la descripció, la URL canònica i les alternates hreflang. El sitemap enumera les cinc llengües.",
+  "rtlTitle": "Defineix la direcció a l’arrel",
+  "rtlBody": "El layout arrel mapà l’àrab i l’hebreu a rtl. Les propietats CSS lògiques gestionen automàticament marges, vores i alineació.",
+  "noteTitle": "Una nota sobre next-translate i App Router",
+  "noteBody": "La llibreria admet App Router, però encara queden incidències obertes de SSG i rutatge. Aquest laboratori verifica la compilació de producció i cada ruta amb Chromium."
+}

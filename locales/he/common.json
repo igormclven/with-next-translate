@@ -1,5 +1,16 @@
 {
-  "title": "דוגמא with-next-translate",
-  "powered": "Powered by",
-  "alt": "Vercel logo"
+  "skipToContent": "דלג לתוכן",
+  "navHome": "בית",
+  "navPlayground": "מעבדה",
+  "navGuide": "מדריך",
+  "primaryNavigation": "ניווט ראשי",
+  "chooseLanguage": "בחר שפה",
+  "footerNote": "מעבדה עצמאית של Next.js 16 ו-next-translate.",
+  "viewSource": "תיעוד הספרייה",
+  "notFoundTitle": "העמוד הזה עבר לשפה אחרת.",
+  "notFoundDescription": "המסלול אינו קיים, אבל שאר המעבדה עדיין כאן.",
+  "backHome": "חזרה הביתה",
+  "errorTitle": "משהו השתבש בעת רינדור העמוד.",
+  "errorDescription": "נסה שוב. אם התקלה נמשכת, הפרטים יהיו ביומן השרת.",
+  "retry": "נסה שוב"
 }

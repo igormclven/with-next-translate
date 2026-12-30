@@ -1,0 +1,16 @@
+{
+  "skipToContent": "Saltar al contenido",
+  "navHome": "Inicio",
+  "navPlayground": "Laboratorio",
+  "navGuide": "Guía",
+  "primaryNavigation": "Navegación principal",
+  "chooseLanguage": "Elegir idioma",
+  "footerNote": "Un laboratorio autocontenido de Next.js 16 y next-translate.",
+  "viewSource": "Documentación de la librería",
+  "notFoundTitle": "Esta página cambió de idioma.",
+  "notFoundDescription": "La ruta no existe, pero el resto del laboratorio sigue aquí.",
+  "backHome": "Volver al inicio",
+  "errorTitle": "Algo falló al renderizar esta página.",
+  "errorDescription": "Inténtalo de nuevo. Si el problema continúa, los registros del servidor tendrán los detalles.",
+  "retry": "Reintentar"
+}
